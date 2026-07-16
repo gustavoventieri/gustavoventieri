@@ -15,25 +15,52 @@
 
 ## 🚀 Skills
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,ts,nodejs,prisma,hibernate,postgresql,mysql,docker" />
-  </a>
-</p>
-
-## 🛠️ Development Tools
+### Back-End
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arch,vscode,idea,eclipse,git,jest" />
+    <img src="https://skillicons.dev/icons?i=java,spring,go" />
   </a>
 </p>
 
+### Front-End
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,tailwind,nextjs,react" />
+  </a>
+</p>
+
+### Database
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  </a>
+</p>
+
+### DevOps & Tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,git,githubactions,docker,cloudflare,vscode,idea," />
+  </a>
+</p>
 <div align="center"> 
    <br>
-   <div align="center">
-      <a href = "mailto:ventierigustavo@gmail.com"><img src="https://img.shields.io/badge/-Gmail-161b22?style=for-the-badge&logo=&logoColor=white" target="_blank"></a>
-      <a href="https://www.linkedin.com/in/gustavo-ventieri" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=white"></a> 
-   </div>
+  <div align="center">
+  <br>
+  <div align="center">
+    <a href="mailto:ventierigustavo@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-161b22?style=for-the-badge" alt="Gmail">
+    </a>
+    <a href="https://www.linkedin.com/in/gustavo-ventieri/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge" alt="LinkedIn">
+    </a>
+    <a href="https://gustavoventieri.com.br" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge" alt="Portfolio">
+    </a>
+  </div>
+</div>
 </div>
 
