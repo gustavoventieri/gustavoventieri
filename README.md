@@ -4,16 +4,16 @@
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Coding GIF" width="500"/>
 </p>
 
-- 💻 Exploring new technologies and developing software solutions  
-- 🧠 Constantly learning and improving my technical skills  
-- 🔍 Passionate about clean code and software architecture  
-- 🐧 Linux enthusiast – I use it daily as my main development environment  
-- 📚 Currently studying Systems Analysis and Development at FATEC Zona Leste  
-- 🌐 Interested in backend development, DevOps practices, and distributed systems  
-- ✨ Working on academic and personal projects to build real-world solutions  
-- 🌍 Intermediate English (B2) – comfortable with technical content and collaboration
+- Exploring new technologies and developing software solutions  
+- Constantly learning and improving my technical skills  
+- Passionate about clean code and software architecture  
+- Linux enthusiast – I use it daily as my main development environment  
+- Currently studying Systems Analysis and Development at FATEC Zona Leste  
+- Interested in backend development, DevOps practices, and distributed systems  
+- Working on academic and personal projects to build real-world solutions  
+- Intermediate English (B2) – comfortable with technical content and collaboration
 
-## 🚀 Skills
+##  Skills
 
 ### Back-End
 
